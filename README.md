@@ -2,12 +2,12 @@
 
 **Code intelligence for Java and Kotlin over MCP.**
 
-> **Status: planned.** Nothing is built yet, and there is nothing to install. Star or watch this repository to hear
-> when the first version is out.
+> **Status: in development.** There is no release yet, and nothing to install. Star or watch this repository to
+> hear when the first version is out.
 
 ## What it is meant to become
 
-IslandScope is planned as a local [MCP](https://modelcontextprotocol.io) server for Java and Kotlin projects, including
+IslandScope is being built as a local [MCP](https://modelcontextprotocol.io) server for Java and Kotlin projects, including
 projects that mix both languages. It will read a project and let your AI agent ask what a text search cannot answer
 reliably:
 
