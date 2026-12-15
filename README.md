@@ -33,13 +33,11 @@ commercial license. The terms will be published here before the first release. I
 
 This repository holds the documentation and, later, the releases.
 
-## Family
+## Made for CodeCivitas
 
-IslandScope belongs to a small family of code-model servers for CodeCivitas, all named *…Scope*. The others are free
-and open source: [EcmaScope](https://github.com/gregordadera/EcmaScope) for TypeScript and JavaScript,
-[SerpentScope](https://github.com/gregordadera/SerpentScope) for Python,
-[GopherScope](https://github.com/gregordadera/GopherScope) for Go and
-[ElephantScope](https://github.com/gregordadera/ElephantScope) for PHP.
+IslandScope writes its model for [CodeCivitas](https://github.com/gregordadera/CodeCivitas), which shows code as a city
+you can walk through with your AI agent. CodeCivitas lists every analyzer it can show, with its languages and status:
+[Where do the facts come from?](https://github.com/gregordadera/CodeCivitas#where-do-the-facts-come-from)
 
 *Java is a registered trademark of Oracle and/or its affiliates. Kotlin is a trademark of the Kotlin Foundation.
 IslandScope is not affiliated with either.*
